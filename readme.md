@@ -3,16 +3,22 @@
 <br><br>
 
 <div align="center" style="text-align: center;">
-  <a href="https://iamprogrammer.lk">
-    <img src="https://avatars.githubusercontent.com/u/17584831?v=4" alt="iamprogrammer.lk" width="200">
+  <a href="https://iamprogrammer.lk/theme_rose_pose">
+    <img src="resource/promo_tile/marquee_promo_tile_1400x560.png" alt="iamprogrammer.lk" width="100%">
   </a>
 </div>
 
 <br><br>
 
-# {{PROJECT_TITLE}}
+# Rose Pose (Theme by I am Programmer)
 
-{{PROJECT_DESCRIPTION}}
+_Theme for Chromium-based Web Browsers_
+
+Strike a graceful balance with Rose Pose. Its delicate rose shades evoke warmth, romance, and charm while maintaining a sleek, modern feel. Made for Google Chrome and other Chromium-based web browsers, it’s a perfect pick for those who appreciate subtle sophistication and timeless beauty.
+
+Transform your browsing experience today with this beautiful theme, where minimalism meets elegance. With this beautifully designed theme, you can enjoy a more pleasant and productive digital journey.
+
+📢 Feel free to leave feedback 📢
 
 > [!TIP]
 >
@@ -199,7 +205,7 @@ See [license][license_md] for more information.
 
 ---
 
-[chromewebstore]: https://chromewebstore.google.com/detail/{{CHROME_EXTENSION_ID}}
+[chromewebstore]: https://chromewebstore.google.com/detail/ihahnhlimemjhmpfijgmnopiolhnmnjj
 [releases]: /../../releases
 [extensions]: chrome://extensions
 [chrome]: https://www.google.com/chrome/
